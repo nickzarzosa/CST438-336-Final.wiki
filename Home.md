@@ -14,5 +14,25 @@ The goal of the beneficiary site is to provide our users with an easy way of sub
 
 ##Branches
 ***
-![](http://imgur.com/ogK1Uxq)
+Will be changed as project goes on:
+[Branching diagram](http://imgur.com/FFU53Dv.jpg)
+
+##UML Diagrams
+***
+![](http://imgur.com/kK242gC.jpg)
+
+Mockups:
+Login <br/>
+![](http://imgur.com/LWsG2TC.jpg)
+
+Dashboard <br/>
+![](http://imgur.com/lniPCBP.jpg)
+
+Profile <br/>
+![](http://imgur.com/yo0LRMc.jpg)
+
+Upload Image <br/>
+![](http://imgur.com/cCjVJVu.jpg)
+
+
 
