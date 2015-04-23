@@ -1,8 +1,5 @@
 # Welcome to the CST438-336-Beneficiary app wiki!
 
-***
-
-
 
 # Introduction
 
