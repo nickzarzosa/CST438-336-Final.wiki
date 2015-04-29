@@ -14,6 +14,9 @@ The goal of the beneficiary site is to provide our users with an easy way of sub
 Will be changed as project goes on:
 [Branching diagram](http://imgur.com/FFU53Dv.jpg)
 
+##Activity Diagram
+***
+<a href="http://imgur.com/JqeXP6F"><img src="http://i.imgur.com/JqeXP6F.png" title="source: imgur.com" /></a>
 ##UML Diagrams
 ***
 ![](http://imgur.com/kK242gC.jpg)
