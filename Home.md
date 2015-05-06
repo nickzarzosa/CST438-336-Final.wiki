@@ -21,6 +21,9 @@ Will be changed as project goes on:
 ***
 ![](http://imgur.com/kK242gC.jpg)
 
+Version 3:
+![](http://imgur.com/eVk6Zl8.jpg)
+
 Mockups:
 Login <br/>
 ![](http://imgur.com/LWsG2TC.jpg)
