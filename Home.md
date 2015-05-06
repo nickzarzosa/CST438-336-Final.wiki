@@ -11,7 +11,7 @@ The goal of the beneficiary site is to provide our users with an easy way of sub
 
 ##Resources
 ***
--phpmyadmin
+-phpmyadmin<br/>
 -codio.com
 
 
