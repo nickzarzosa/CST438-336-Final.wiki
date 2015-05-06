@@ -12,7 +12,7 @@ The goal of the beneficiary site is to provide our users with an easy way of sub
 ##Branches
 ***
 Will be changed as project goes on:
-[Branching diagram](http://imgur.com/FFU53Dv.jpg)
+[Branching diagram](http://imgur.com/UQazh8m.jpg)
 
 ##Activity Diagram
 ***
