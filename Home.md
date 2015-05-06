@@ -9,6 +9,12 @@ The goal of the beneficiary site is to provide our users with an easy way of sub
 ## Updates!
 ***
 
+##Resources
+***
+-phpmyadmin
+-codio.com
+
+
 ##Branches
 ***
 Will be changed as project goes on:
