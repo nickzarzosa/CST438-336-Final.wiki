@@ -8,6 +8,11 @@ The goal of the beneficiary site is to provide our users with an easy way of sub
 
 ## Updates!
 ***
+##Important Links
+-[Pivitol Tracker](https://www.pivotaltracker.com/n/projects/1283280)<br/>
+-[Travis-CI page](https://travis-ci.org/nickzarzosa/CST438-336-Final)<br/>
+-[Vision Document](https://docs.google.com/a/csumb.edu/document/d/1lKTxyPk62G0UbRVtzMH0U5ufGakvKPhfu25UUptrOSI/edit?usp=sharing)<br/>
+Other documents should be included within this wiki page.
 
 ##Resources
 ***
