@@ -30,8 +30,8 @@ Will be changed as project goes on:
 
 ##Configuration Management
 ***
-Will be changed as project goes on:
-[Branching diagram](http://imgur.com/UQazh8m.jpg)
+System Changes were tracked using github, the configuration manager Michael was responsible for tracking commits and saving a particular version of the application once a major feature was completed. This was to insure that any changes or mistakes could be reversed if needed. Once the application was at its production level Michael would add new features to the production version of the application hosted on the cloud platform. 
+
 
 ##Unit/Black Box Testing
 
