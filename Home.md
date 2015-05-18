@@ -28,6 +28,17 @@ Other documents should be included within this wiki page.
 Will be changed as project goes on:
 [Branching diagram](http://imgur.com/UQazh8m.jpg)
 
+##Configuration Management
+***
+Will be changed as project goes on:
+[Branching diagram](http://imgur.com/UQazh8m.jpg)
+
+##Unit/Black Box Testing
+
+Unit Testing was one of the first hurdles our team could not overcome, configuration was unsuccessful after many attempts. Builds could not complete and the PhP unit testing was not completed during the build attempts in Travis CI after 92 builds we were still unable to overcome the hurdle. 
+
+Black box testing was completed within the team and one outside of the team. After a function was finished a different team member was to test the functionality of the feature. Black box testing showed that we would require form field validation. 
+
 ##Activity Diagram
 ***
 <a href="http://imgur.com/JqeXP6F"><img src="http://i.imgur.com/JqeXP6F.png" title="source: imgur.com" /></a>
