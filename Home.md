@@ -13,10 +13,11 @@ The goal of the beneficiary site is to provide our users with an easy way of sub
 -[Travis-CI page](https://travis-ci.org/nickzarzosa/CST438-336-Final)<br/>
 -[Vision Document](https://docs.google.com/a/csumb.edu/document/d/1lKTxyPk62G0UbRVtzMH0U5ufGakvKPhfu25UUptrOSI/edit?usp=sharing)<br/>
 Other documents should be included within this wiki page.
+
 ##Sprints and Versions
 -[Sprint 1: Prototype](http://toast-disco.codio.io:3000/FinalProject.V1/CST438-336-Final/Index.html)<br/>
              
-         Prototype was the first sprint to create a web application with the basic sign in, log out functions. This was also our first attempt at the major functional requirement of uploading documents.
+Prototype was the first sprint to create a web application with the basic sign in, log out functions. This was also our first attempt at the major functional requirement of uploading documents.
 
 -[Sprint 2: Version 1](http://toast-disco.codio.io:3000/FinalProject2.02/CST438-336-Final/Index.html)<br/>
 
