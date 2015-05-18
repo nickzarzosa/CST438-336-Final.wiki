@@ -1,7 +1,11 @@
 ##Sprints and Versions
+-[Sprint 0: Prototype using Parse.com](http://toast-disco.codio.io:3000/FinalProject2.02/CST438-336-Final/Parse%20Test/createUser2.html)<br/>
+             
+Prototype 0 was the first sprint to integrate Parse.com into our web application. Parse.com uses objects instead of records to create database entities. We were able to create a form and save objects using parse.com. We quickly redirected our attention to MySQL as it was a requirement.
+
 -[Sprint 1: Prototype](http://toast-disco.codio.io:3000/FinalProject.V1/CST438-336-Final/Index.html)<br/>
              
-Prototype was the first sprint to create a web application with the basic sign in, log out functions. This was also our first attempt at the major functional requirement of uploading documents.
+Prototype was the second sprint to create a web application with the basic sign in, log out functions. This was also our first attempt at the major functional requirement of uploading documents.
 
 -[Sprint 2: Version 1](http://toast-disco.codio.io:3000/FinalProject2.02/CST438-336-Final/Index.html)<br/>
 
